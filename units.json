@@ -242,6 +242,164 @@
      "Builds a branch on CI and installs it over adb."
     ]
    ]
+  },
+  {
+   "id": "cargame",
+   "no": "07",
+   "n": "Customizable garage",
+   "c": "#ffd23f",
+   "img": "https://raw.githubusercontent.com/ghostaiproject/cer01-releases/main/img/cargame.jpg",
+   "kind": "Android car game",
+   "ver": "main",
+   "st": "groundwork",
+   "ok": true,
+   "d": "Realistic car customizing game for Android (S23): build, tune and drive on a map inspired by Terrebonne and Québec nature. Working title.",
+   "b": [
+    "Cars first; motorcycles come as a later feature.",
+    "Realistic look, tuned to stay smooth on the S23.",
+    "Free, no ads, multiplayer on a free option.",
+    "Winter and snow in v1; free assets, upgraded."
+   ],
+   "nv": "Groundwork on the laptop first; heavier work moves to a desktop later.",
+   "tu": [
+    [
+     "/load",
+     "Pick Car game in the numbered menu."
+    ],
+    [
+     "ask",
+     "Describe the feature; commits get batched."
+    ],
+    [
+     "build",
+     "Test the APK on the S23."
+    ],
+    [
+     "/save",
+     "Writes HANDOFF.md, then a fresh chat."
+    ]
+   ],
+   "repo": "ghostaiproject/Cargame",
+   "auto": {
+    "ver": "sha"
+   },
+   "fr": {
+    "n": "Garage personnalisable",
+    "kind": "Jeu d'auto Android",
+    "st": "fondations",
+    "d": "Jeu réaliste de personnalisation d'autos pour Android (S23) : monter, tuner et conduire sur une carte inspirée de Terrebonne et de la nature du Québec. Nom temporaire.",
+    "b": [
+     "Les autos d'abord; les motos viendront plus tard.",
+     "Look réaliste, optimisé pour rester fluide sur le S23.",
+     "Gratuit, sans pub, multijoueur sur une option gratuite.",
+     "Hiver et neige dès la v1; assets gratuits, améliorés."
+    ],
+    "nv": "Fondations sur le portable d'abord; le gros du travail passera sur un PC de bureau plus tard."
+   }
+  },
+  {
+   "id": "theta",
+   "no": "08",
+   "n": "Theta",
+   "c": "#8fe3cf",
+   "img": "https://raw.githubusercontent.com/ghostaiproject/cer01-releases/main/img/theta.jpg",
+   "kind": "Offline AI app",
+   "ver": "phase 1",
+   "st": "in progress",
+   "ok": true,
+   "d": "A calm voice AI that runs 100% on the phone: talk-to-talk sessions, bilingual FR/EN, nothing ever leaves the device.",
+   "b": [
+    "Fully offline and private: no account, no cloud, no data sharing.",
+    "Voice sessions like a real appointment, open-ended.",
+    "Bilingual FR/EN, learns your slang.",
+    "Organic waves look; one long intake to start."
+   ],
+   "nv": "6 phases, one per Claude Code session: brain, voice, sessions, sleep, progress, polish.",
+   "tu": [
+    [
+     "/load",
+     "Pick Theta in the numbered menu."
+    ],
+    [
+     "THETA_SPEC.md",
+     "The blueprint; read it first."
+    ],
+    [
+     "phase",
+     "Build one phase, test it on the S23."
+    ],
+    [
+     "/save",
+     "Writes HANDOFF.md, then a fresh chat."
+    ]
+   ],
+   "repo": "",
+   "auto": {},
+   "fr": {
+    "kind": "App IA hors ligne",
+    "st": "en cours",
+    "d": "Une IA vocale apaisante qui roule 100 % sur le téléphone : séances en voix à voix, bilingue FR/EN, rien ne quitte l'appareil.",
+    "b": [
+     "Entièrement hors ligne et privé : pas de compte, pas de cloud, aucun partage.",
+     "Séances vocales comme un vrai rendez-vous, sans fin fixe.",
+     "Bilingue FR/EN, apprend ton slang.",
+     "Look vagues organiques; une longue entrevue de départ."
+    ],
+    "nv": "6 phases, une par session Claude Code : cerveau, voix, séances, sommeil, progrès, finition."
+   }
+  },
+  {
+   "id": "mdreader",
+   "no": "09",
+   "n": "MD Reader",
+   "c": "#c9b8ff",
+   "img": "https://raw.githubusercontent.com/ghostaiproject/cer01-releases/main/img/mdreader.jpg",
+   "kind": "Android .md reader",
+   "ver": "new",
+   "st": "new",
+   "ok": true,
+   "d": "Reads project docs (CLAUDE.md, README...) on Android with an advanced, easy-to-read UI: dark glass, bold editorial type.",
+   "b": [
+    "Home library of every .md found on the phone.",
+    "Search + jump, element inspector, themes with motion.",
+    "Auto-loads any referenced .md, from the phone or GitHub repos.",
+    "PC only as an occasional source, never required."
+   ],
+   "nv": "Real installable APK, personal use only.",
+   "tu": [
+    [
+     "/load",
+     "Pick MD Reader in the numbered menu."
+    ],
+    [
+     "ask",
+     "Describe the screen or feature."
+    ],
+    [
+     "build",
+     "Install the APK on the S23."
+    ],
+    [
+     "/save",
+     "Writes HANDOFF.md, then a fresh chat."
+    ]
+   ],
+   "repo": "",
+   "auto": {},
+   "fr": {
+    "n": "Lecteur MD",
+    "kind": "Lecteur .md Android",
+    "st": "nouveau",
+    "ver": "nouveau",
+    "d": "Lit les docs de projet (CLAUDE.md, README...) sur Android avec une interface avancée et facile à lire : verre sombre, typo éditoriale audacieuse.",
+    "b": [
+     "Bibliothèque de tous les .md trouvés sur le téléphone.",
+     "Recherche + saut, inspecteur d'éléments, thèmes animés.",
+     "Charge tout seul les .md référencés, du téléphone ou des repos GitHub.",
+     "Le PC seulement comme source d'appoint, jamais obligatoire."
+    ],
+    "nv": "Vrai APK installable, usage personnel seulement."
+   }
   }
  ]
 }
