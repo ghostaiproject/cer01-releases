@@ -7,7 +7,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 TOKEN = os.environ.get("GH_TOKEN", "")
 API = "https://api.github.com/"
-GS = "https://raw.githubusercontent.com/ghostaiproject/Ghostskills/main/site/data.json"
+GS = "https://raw.githubusercontent.com/ghostaiproject/Ghostskills/map-data/data.json"
 
 
 def get(url, raw=False):
@@ -51,7 +51,10 @@ def main():
     for c in cards:
         u = dict(c); repo = u.get("repo"); auto = u.pop("auto", {}) or {}
         prev = oldu.get(u["id"], {})
-        for k in ("ver", "st", "ok", "upd"):     # last known live values stay when a repo can't be read
+        # last known live values stay when a repo can't be read, but only the ones "auto" drives:
+        # everything else (st, ver of a hand-kept card) follows units.json
+        keep = ["upd"] + (["ver"] if auto.get("ver") else []) + (["st", "ok"] if auto.get("run") else [])
+        for k in keep:
             if k in prev and prev.get("live"):
                 u[k] = prev[k]
         if repo:
